@@ -1,0 +1,10 @@
+{
+  "alphabet": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "img_h": 32,
+  "img_w": 128,
+  "params": 626949,
+  "onnx_bytes": 2508810,
+  "locale": "in",
+  "note": "",
+  "synthetic_font_note": "Trained on synthetic renders using a bold sans substitute, not the proprietary SANS 1116 GE plate typeface."
+}

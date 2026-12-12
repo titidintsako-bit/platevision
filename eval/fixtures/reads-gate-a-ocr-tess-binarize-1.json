@@ -1,0 +1,317 @@
+{
+  "clip": "gate-a",
+  "locale": "in",
+  "labels": [
+    "KA02MN1826",
+    "KA02MM9091",
+    "KA02MH7256"
+  ],
+  "captured": {
+    "query": "ocr=tess&binarize=1",
+    "wall_s": 33.5,
+    "source": "Kaggle car-number-plate-video (Apache-2.0), transcoded"
+  },
+  "crops": [
+    {
+      "track": 1,
+      "raw": "",
+      "confidence": 0,
+      "ms": 394,
+      "at": 2323
+    },
+    {
+      "track": 2,
+      "raw": "",
+      "confidence": 0,
+      "ms": 402,
+      "at": 3402
+    },
+    {
+      "track": 3,
+      "raw": "T",
+      "confidence": 64,
+      "ms": 359,
+      "at": 4524
+    },
+    {
+      "track": 4,
+      "raw": "",
+      "confidence": 0,
+      "ms": 34,
+      "at": 4558
+    },
+    {
+      "track": 4,
+      "raw": "",
+      "confidence": 0,
+      "ms": 37,
+      "at": 5243
+    },
+    {
+      "track": 5,
+      "raw": "",
+      "confidence": 0,
+      "ms": 37,
+      "at": 5940
+    },
+    {
+      "track": 5,
+      "raw": "",
+      "confidence": 0,
+      "ms": 371,
+      "at": 6673
+    },
+    {
+      "track": 5,
+      "raw": "",
+      "confidence": 0,
+      "ms": 26,
+      "at": 7040
+    },
+    {
+      "track": 6,
+      "raw": "",
+      "confidence": 0,
+      "ms": 27,
+      "at": 7740
+    },
+    {
+      "track": 7,
+      "raw": "X102HN 18264",
+      "confidence": 94,
+      "ms": 359,
+      "at": 8416
+    },
+    {
+      "track": 8,
+      "raw": "IKAO2HN18265",
+      "confidence": 92,
+      "ms": 349,
+      "at": 9110
+    },
+    {
+      "track": 9,
+      "raw": "RKAOZKN18265",
+      "confidence": 91,
+      "ms": 365,
+      "at": 10166
+    },
+    {
+      "track": 10,
+      "raw": "KA02HN18264",
+      "confidence": 94,
+      "ms": 347,
+      "at": 10513
+    },
+    {
+      "track": 11,
+      "raw": "KAOZWN1E20",
+      "confidence": 89,
+      "ms": 729,
+      "at": 11242
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 30,
+      "at": 13696
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 32,
+      "at": 14422
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 981,
+      "at": 15783
+    },
+    {
+      "track": 13,
+      "raw": "L",
+      "confidence": 20,
+      "ms": 460,
+      "at": 16243
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 411,
+      "at": 16655
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 429,
+      "at": 17083
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 961,
+      "at": 18044
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 460,
+      "at": 18504
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 29,
+      "at": 18534
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 430,
+      "at": 18963
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 34,
+      "at": 18997
+    },
+    {
+      "track": 17,
+      "raw": "KAO2NMSO5F",
+      "confidence": 86,
+      "ms": 1379,
+      "at": 20376
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 462,
+      "at": 20838
+    },
+    {
+      "track": 17,
+      "raw": "O2WM909",
+      "confidence": 90,
+      "ms": 461,
+      "at": 21299
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 33,
+      "at": 21332
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 882,
+      "at": 22214
+    },
+    {
+      "track": 19,
+      "raw": "MAO2MM909F",
+      "confidence": 86,
+      "ms": 441,
+      "at": 22656
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 455,
+      "at": 23110
+    },
+    {
+      "track": 21,
+      "raw": "AKA02MM9094",
+      "confidence": 91,
+      "ms": 475,
+      "at": 23586
+    },
+    {
+      "track": 22,
+      "raw": "1KA02MM909",
+      "confidence": 86,
+      "ms": 491,
+      "at": 24078
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 439,
+      "at": 24518
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 488,
+      "at": 25006
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 468,
+      "at": 25473
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 881,
+      "at": 26355
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 410,
+      "at": 26764
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 869,
+      "at": 27633
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 28,
+      "at": 27662
+    },
+    {
+      "track": 12,
+      "raw": "SIU",
+      "confidence": 93,
+      "ms": 1292,
+      "at": 28954
+    },
+    {
+      "track": 23,
+      "raw": "",
+      "confidence": 0,
+      "ms": 432,
+      "at": 33467
+    }
+  ]
+}

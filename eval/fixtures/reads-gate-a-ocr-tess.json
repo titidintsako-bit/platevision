@@ -1,0 +1,275 @@
+{
+  "clip": "gate-a",
+  "locale": "in",
+  "labels": [
+    "KA02MN1826",
+    "KA02MM9091",
+    "KA02MH7256"
+  ],
+  "captured": {
+    "query": "ocr=tess",
+    "wall_s": 33.8,
+    "source": "Kaggle car-number-plate-video (Apache-2.0), transcoded"
+  },
+  "crops": [
+    {
+      "track": 1,
+      "raw": "",
+      "confidence": 0,
+      "ms": 469,
+      "at": 2392
+    },
+    {
+      "track": 2,
+      "raw": "",
+      "confidence": 0,
+      "ms": 29,
+      "at": 3118
+    },
+    {
+      "track": 3,
+      "raw": "",
+      "confidence": 0,
+      "ms": 413,
+      "at": 4512
+    },
+    {
+      "track": 3,
+      "raw": "",
+      "confidence": 0,
+      "ms": 415,
+      "at": 4927
+    },
+    {
+      "track": 4,
+      "raw": "",
+      "confidence": 0,
+      "ms": 420,
+      "at": 5347
+    },
+    {
+      "track": 5,
+      "raw": "",
+      "confidence": 0,
+      "ms": 357,
+      "at": 5705
+    },
+    {
+      "track": 4,
+      "raw": "",
+      "confidence": 0,
+      "ms": 347,
+      "at": 6052
+    },
+    {
+      "track": 6,
+      "raw": "",
+      "confidence": 0,
+      "ms": 22,
+      "at": 6074
+    },
+    {
+      "track": 6,
+      "raw": "",
+      "confidence": 0,
+      "ms": 30,
+      "at": 6774
+    },
+    {
+      "track": 6,
+      "raw": "",
+      "confidence": 0,
+      "ms": 37,
+      "at": 7476
+    },
+    {
+      "track": 7,
+      "raw": "",
+      "confidence": 0,
+      "ms": 35,
+      "at": 8171
+    },
+    {
+      "track": 8,
+      "raw": "A02KN182",
+      "confidence": 88,
+      "ms": 356,
+      "at": 9238
+    },
+    {
+      "track": 9,
+      "raw": "KA024N 1826",
+      "confidence": 92,
+      "ms": 446,
+      "at": 10062
+    },
+    {
+      "track": 10,
+      "raw": "AO2MN1826",
+      "confidence": 93,
+      "ms": 958,
+      "at": 11021
+    },
+    {
+      "track": 11,
+      "raw": "",
+      "confidence": 0,
+      "ms": 887,
+      "at": 11950
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 430,
+      "at": 14273
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 491,
+      "at": 14763
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 856,
+      "at": 15620
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 1288,
+      "at": 16908
+    },
+    {
+      "track": 13,
+      "raw": "",
+      "confidence": 0,
+      "ms": 22,
+      "at": 16930
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 860,
+      "at": 17790
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 970,
+      "at": 18760
+    },
+    {
+      "track": 15,
+      "raw": "A02MN91",
+      "confidence": 84,
+      "ms": 883,
+      "at": 19642
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 415,
+      "at": 20057
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 505,
+      "at": 20562
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 840,
+      "at": 21402
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 447,
+      "at": 21849
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 31,
+      "at": 21880
+    },
+    {
+      "track": 20,
+      "raw": "W02MM9094",
+      "confidence": 86,
+      "ms": 876,
+      "at": 22757
+    },
+    {
+      "track": 21,
+      "raw": "KA02MM9094",
+      "confidence": 87,
+      "ms": 879,
+      "at": 23636
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 910,
+      "at": 24547
+    },
+    {
+      "track": 23,
+      "raw": "KA02MIM909",
+      "confidence": 89,
+      "ms": 461,
+      "at": 25008
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 452,
+      "at": 25461
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 475,
+      "at": 25935
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 1754,
+      "at": 27690
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 416,
+      "at": 28105
+    },
+    {
+      "track": 12,
+      "raw": "",
+      "confidence": 0,
+      "ms": 473,
+      "at": 28579
+    }
+  ]
+}

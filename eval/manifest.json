@@ -1,0 +1,54 @@
+[
+  {
+    "id": "gate-a",
+    "labels": [
+      "KA02MN1826",
+      "KA02MM9091",
+      "KA02MH7256"
+    ],
+    "locale": "in",
+    "duration_s": 31,
+    "source": "Kaggle car-number-plate-video (Apache-2.0), transcoded"
+  },
+  {
+    "id": "gate-c",
+    "labels": [
+      "GX15OGJ",
+      "BG65USJ",
+      "NA54KGJ",
+      "AF65JKV"
+    ],
+    "locale": "uk",
+    "duration_s": 24,
+    "source": "YouTube FsGPxhidwGg, 2.0-26.0 s of 60.07 s, re-encoded h264, no audio"
+  },
+  {
+    "id": "gate-b",
+    "labels": [
+      "KA02MN1826",
+      "KA02MM9091",
+      "KA02MH7256"
+    ],
+    "locale": "in",
+    "duration_s": 39,
+    "source": "Free stock video from Pixabay (surendrabhati)"
+  },
+  {
+    "id": "gate-d",
+    "labels": [
+      "GX15OGJ",
+      "KM05ZZK",
+      "WR02FKD",
+      "AK64DMV",
+      "EF10DZT",
+      "NA54KGJ",
+      "BG65USJ",
+      "LM15ZZG",
+      "GJ06EPD",
+      "KH06KSU"
+    ],
+    "locale": "uk",
+    "duration_s": 24,
+    "source": "YouTube FsGPxhidwGg 1080p, lane crop at native pixels (same footage as gate-c)"
+  }
+]

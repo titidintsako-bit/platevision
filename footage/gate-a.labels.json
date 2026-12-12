@@ -1,0 +1,8 @@
+{
+  "clip": "gate-a.mp4",
+  "camera": "ANPR sample · Bengaluru",
+  "source": "ANPR / SafePro sample CCTV clip, 1280x720, 31 s",
+  "locale": "in",
+  "plates": ["KA02MN1826", "KA02MM9091", "KA02MH7256"],
+  "note": "Plate strings read off the burned-in overlay and the parked Honda in the last third of the clip. Used as an independent ground truth for the accuracy counter."
+}

@@ -1,0 +1,27 @@
+node_modules/
+server.log
+training/data/
+training/out/
+eval/results/
+__pycache__/
+eval/.bench/
+
+# Public release: do not publish footage whose rights are not ours to give.
+# gate-a.mp4 is Apache-2.0 and stays. See RELEASE.md and ATTRIBUTIONS.md.
+footage/FsGPxhidwGg.mp4
+footage/gate-b.mp4
+footage/gate-c.mp4
+footage/gate-d.mp4
+
+# Their label files go too: they describe clips that are not in the repo.
+footage/gate-b.labels.json
+footage/gate-c.labels.json
+footage/gate-d.labels.json
+
+# Ultralytics YOLOv8n checkpoint (AGPL-3.0). The app uses
+# vendor/models/plates.onnx, not this file.
+yolov8n.pt
+
+# Local attachments and scratch files.
+.cloud-attachments/
+demo/*.webm

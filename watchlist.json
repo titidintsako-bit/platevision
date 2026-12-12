@@ -1,0 +1,8 @@
+{
+  "name": "Demo watchlist",
+  "plates": [
+    { "plate": "KA02MM9091", "reason": "Demo entry · stolen vehicle" },
+    { "plate": "BG65USJ", "reason": "Demo entry · stolen vehicle" },
+    { "plate": "EF10DZT", "reason": "Demo entry · outstanding fines" }
+  ]
+}

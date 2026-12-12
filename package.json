@@ -1,0 +1,13 @@
+{
+  "name": "platevision",
+  "version": "1.1.0",
+  "description": "Browser-side ANPR: four-point ROI gate, plate detection, plate recognition and multi-frame voting",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/",
+    "eval": "python3 eval/sweep.py",
+    "check:offline": "python3 eval/offline_check.py",
+    "bench": "node eval/bench.mjs"
+  },
+  "private": true
+}

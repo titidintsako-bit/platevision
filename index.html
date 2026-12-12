@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PlateVision — ANPR Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="appbar">
+      <div class="brand">
+        <span class="brand-mark">PV</span>
+        <span class="brand-copy">
+          <strong>PlateVision</strong>
+          <small>ANPR Dashboard</small>
+        </span>
+      </div>
+
+      <span class="clock" id="clockValue">—</span>
+
+      <div class="appbar-right">
+        <button class="btn ghost" id="btnAlarmTest" type="button" title="Play the alarm sound now">
+          Test alarm
+        </button>
+        <button class="btn privacy-toggle" id="btnPrivacy" type="button" aria-pressed="false" title="Hide the middle of each plate on this screen">
+          Privacy
+        </button>
+        <button class="btn board-toggle" id="btnBoard" type="button" aria-pressed="false" title="Big screen for the demo">
+          Board
+        </button>
+        <span class="live" id="liveBadge">
+          <span class="dot" id="statusDot"></span>
+          <span id="statusText">booting</span>
+        </span>
+      </div>
+    </header>
+
+    <div class="alarm" id="watchBanner" hidden role="alert" aria-live="assertive">
+      <span class="alarm-tag">Wanted plate</span>
+      <span class="alarm-plate" id="watchBannerPlate">——————</span>
+      <span class="alarm-copy">
+        <b id="watchBannerReason">On the watchlist</b>
+        <small id="watchBannerMeta">—</small>
+      </span>
+      <img class="alarm-shot" id="watchBannerShot" alt="Car photo" hidden />
+      <button class="btn alarm-dismiss" id="btnWatchDismiss" type="button">Dismiss</button>
+    </div>
+
+    <main class="dashboard">
+      <section class="panel feed-panel">
+        <div class="feed-head">
+          <div class="feed-title">
+            <span class="rec"></span>
+            <span>CAM-04</span>
+            <span class="sep">/</span>
+            <span class="feed-source" id="sourceLabel">ANPR sample</span>
+          </div>
+          <div class="feed-meta">
+            <span><b id="fpsValue">—</b> fps</span>
+            <span><b id="resValue">1280×720</b></span>
+            <span class="model-chip" id="modelLabel">loading detector…</span>
+          </div>
+        </div>
+
+        <div class="stage-wrap" id="stageWrap">
+          <video id="feed" class="stage-media" muted loop playsinline preload="auto"></video>
+          <canvas id="overlay" width="1280" height="720"></canvas>
+          <p class="stage-hint">drag the four corner handles to reshape the gate</p>
+        </div>
+
+        <div class="controls">
+          <button class="btn" id="btnPlay" type="button">Pause feed</button>
+          <button class="btn" id="btnReset" type="button">Reset gate</button>
+          <label class="btn" for="fileInput">Upload footage</label>
+          <input id="fileInput" type="file" accept="video/*" hidden />
+          <button class="btn" id="btnCamera" type="button" title="Read plates from a webcam or phone camera">Live camera</button>
+          <button class="btn ghost" id="btnClip" type="button" hidden>Back to sample clip</button>
+          <label class="btn ghost" id="btnWatchlist" for="watchlistInput" title="Load a list of plate strings">Watchlist</label>
+          <input id="watchlistInput" type="file" accept=".json,.txt,.csv,application/json,text/plain" hidden />
+        </div>
+      </section>
+
+      <aside class="rail">
+        <section class="tiles" aria-label="Session summary">
+          <div class="tile">
+            <span>Plates read</span>
+            <b id="statPlates">0</b>
+            <small>published to log</small>
+          </div>
+          <div class="tile">
+            <span>No read</span>
+            <b id="statNoRead">0</b>
+            <small>refused by vote</small>
+          </div>
+          <div class="tile">
+            <span>Vehicles</span>
+            <b id="statVehicles">0</b>
+            <small>tracks gated</small>
+          </div>
+          <div class="tile">
+            <span>Match</span>
+            <b id="statAccuracy">—</b>
+            <small id="accuracyNote">plates matched</small>
+          </div>
+        </section>
+
+        <section class="panel zoom-card">
+          <div class="card-head">
+            <h2>Plate zoom · vehicle</h2>
+            <span class="chip subtle" id="zoomState">awaiting</span>
+          </div>
+          <canvas id="plateZoom" width="360" height="120" class="plate-zoom"></canvas>
+          <div class="zoom-foot">
+            <span>Avg confidence</span>
+            <b id="statConfidence">—</b>
+          </div>
+        </section>
+
+        <section class="panel result-card">
+          <div class="card-head">
+            <h2>Recognised number</h2>
+            <span class="chip" id="plateVotes">0 votes</span>
+          </div>
+          <div class="plate-number" id="plateText">——————</div>
+          <div class="conf-row">
+            <span>Confidence</span>
+            <b id="plateConf">—</b>
+          </div>
+          <div class="meter"><i id="plateBar" style="width: 0%"></i></div>
+          <dl class="micro">
+            <div><dt>Detector</dt><dd id="detMs">—</dd></div>
+            <div><dt>OCR</dt><dd id="statLatency">—</dd></div>
+            <div><dt>Frames</dt><dd id="plateFrames">0</dd></div>
+          </dl>
+        </section>
+
+        <section class="panel recent-card">
+          <div class="card-head">
+            <h2>Recent plates</h2>
+            <span class="chip subtle" id="logCount">0</span>
+          </div>
+          <ul class="recent-list" id="historyBody">
+            <li class="recent-empty">waiting for a vehicle to enter the gate…</li>
+          </ul>
+        </section>
+
+        <section class="panel shots-card" data-dashboard-only>
+          <div class="card-head">
+            <h2>Wanted photos</h2>
+            <span class="chip subtle" id="shotsCount">0</span>
+          </div>
+          <ul class="shots-list" id="shotsList">
+            <li class="shots-empty">no wanted photo yet</li>
+          </ul>
+        </section>
+
+        <section class="pipeline-strip" aria-label="Pipeline counters" data-dashboard-only>
+          <span><b id="countDetect">0</b>detected</span>
+          <span><b id="countZone">0</b>in ROI</span>
+          <span><b id="countEnhance">0</b>crops</span>
+          <span><b id="countOcr">0</b>reads</span>
+          <span><b id="countVotes">0</b>stable</span>
+          <span title="recogniser output the plate grammar could not turn into a plate"><b id="countDropped">0</b>dropped</span>
+          <span class="pipeline-ms">ocr <em id="ocrMs">—</em></span>
+        </section>
+      </aside>
+
+      <aside class="board-rail" id="boardRail" aria-label="Live gate board">
+        <div class="board-head">
+          <div>
+            <span class="board-kicker">Live gate board</span>
+            <span class="board-camera" id="boardCamera">CAM-04</span>
+          </div>
+          <button class="btn ghost" id="btnBoardExit" type="button">Exit board</button>
+        </div>
+
+        <section class="board-hero" id="boardHero" aria-live="polite">
+          <span class="board-hero-label">Latest plate</span>
+          <strong id="boardHeroPlate">——————</strong>
+          <span class="board-hero-meta" id="boardHeroMeta">awaiting the first read</span>
+        </section>
+
+        <section class="scoreboard" aria-label="Session scoreboard">
+          <div class="score">
+            <span>Plates read</span>
+            <b id="boardPlates">0</b>
+            <small>this session</small>
+          </div>
+          <div class="score wanted-score">
+            <span>Wanted hits</span>
+            <b id="boardHits">0</b>
+            <small>watchlist matches</small>
+          </div>
+          <div class="score">
+            <span>Vehicles</span>
+            <b id="boardVehicles">0</b>
+            <small>one plate each</small>
+          </div>
+          <div class="score">
+            <span>Avg read</span>
+            <b id="boardConfidence">—</b>
+            <small>read quality</small>
+          </div>
+        </section>
+
+        <section class="board-stream">
+          <div class="board-stream-head">
+            <span>Plates through the gate</span>
+            <span class="chip subtle" id="boardCount">0</span>
+          </div>
+          <ul class="board-list" id="boardList">
+            <li class="board-empty">waiting for a vehicle to enter the gate…</li>
+          </ul>
+        </section>
+      </aside>
+    </main>
+
+    <div class="story" id="story" hidden role="dialog" aria-modal="true" aria-labelledby="storyPlate">
+      <div class="story-panel">
+        <div class="story-head">
+          <span class="story-kicker">Plate story</span>
+          <button class="btn ghost" id="btnStoryClose" type="button">Close</button>
+        </div>
+        <div class="story-media">
+          <video id="storyVideo" class="story-video" muted playsinline preload="auto" hidden></video>
+          <img id="storyCrop" class="story-crop" alt="Plate crop" hidden />
+          <p class="story-note" id="storyNote" hidden></p>
+        </div>
+        <div class="story-body">
+          <strong id="storyPlate">——————</strong>
+          <span class="story-meta" id="storyMeta">—</span>
+        </div>
+      </div>
+    </div>
+
+    <script src="vendor/tesseract/tesseract.min.js"></script>
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

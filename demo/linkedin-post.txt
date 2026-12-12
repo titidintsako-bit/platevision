@@ -1,0 +1,36 @@
+PlateVision — LinkedIn post (plain text)
+
+Attach demo/platevision-demo.mp4 first, then paste everything between the lines.
+
+
+------------------------------------------------------------------
+I built a number-plate reader that runs entirely in a browser tab.
+
+No cloud. No API keys. No video leaves the laptop.
+
+It started as a gate tool for traffic policing. This week I added the parts that make it demo-ready in under a minute:
+
+- Reads plates from a live camera or recorded footage
+- Votes across frames before it publishes a number, and refuses weak reads
+- Checks the plate against a local wanted list and raises an alarm
+- Replays the moment the car crossed, with the plate crop as evidence
+- Saves a photo of the car on every wanted hit
+- Has a privacy mode that hides plates and pictures on a public screen
+
+The models are bundled with the page, so it works offline. Everything runs on this machine. That also means no per-camera cloud bill, and no footage leaving the site.
+
+This is a working prototype, not a certified enforcement product. The numbers in the README come from test clips, not from a city deployment.
+
+28-second demo below. Code, README and the measured limits are in the first comment.
+
+Sample footage: Kaggle car-number-plate-video (Apache-2.0). Plate detector: Murd0ck YOLOv8n (CC BY 4.0).
+
+#ANPR #ComputerVision #EdgeAI #PrivacyByDesign #PublicSafety
+------------------------------------------------------------------
+
+
+First comment, after the post:
+
+Code and README: <add the repository link here>
+
+Built with ONNX Runtime Web, a YOLOv8n plate detector (CC BY 4.0) and a CRNN trained here on synthetic plates. Sample footage: Kaggle car-number-plate-video (Apache-2.0). Nothing leaves the page.
