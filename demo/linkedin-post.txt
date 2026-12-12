@@ -15,7 +15,7 @@ It started as a gate tool for traffic policing. This week I added the parts that
 - Checks the plate against a local wanted list and raises an alarm
 - Replays the moment the car crossed, with the plate crop as evidence
 - Saves a photo of the car on every wanted hit
-- Has a privacy mode that hides plates and pictures on a public screen
+- Has a privacy mode that masks the plates and blurs the photos on a public screen
 
 The models are bundled with the page, so it works offline. Everything runs on this machine. That also means no per-camera cloud bill, and no footage leaving the site.
 
@@ -31,6 +31,6 @@ Sample footage: Kaggle car-number-plate-video (Apache-2.0). Plate detector: Murd
 
 First comment, after the post:
 
-Code and README: <add the repository link here>
+Code and README: https://github.com/titidintsako-bit/platevision
 
 Built with ONNX Runtime Web, a YOLOv8n plate detector (CC BY 4.0) and a CRNN trained here on synthetic plates. Sample footage: Kaggle car-number-plate-video (Apache-2.0). Nothing leaves the page.

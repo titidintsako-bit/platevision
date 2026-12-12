@@ -26,7 +26,7 @@ make it demo-ready in under a minute:
 - Checks the plate against a local wanted list and raises an alarm
 - Replays the moment the car crossed, with the plate crop as evidence
 - Saves a photo of the car on every wanted hit
-- Has a privacy mode that hides plates and pictures on a public screen
+- Has a privacy mode that masks the plates and blurs the photos on a public screen
 
 The models are bundled with the page, so it works offline. Everything runs on this
 machine. That also means no per-camera cloud bill, and no footage leaving the site.
