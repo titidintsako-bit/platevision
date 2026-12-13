@@ -313,4 +313,5 @@ vendor/               model, ONNX Runtime Web, Tesseract (all vendored, offline)
 - onnxruntime-web: **MIT**
 
 Full attribution, source links and the exact files vendored are in
-[ATTRIBUTIONS.md](ATTRIBUTIONS.md). This project's own code has no licence file yet.
+[ATTRIBUTIONS.md](ATTRIBUTIONS.md). This project's own code is **MIT** (see
+[LICENSE](LICENSE)); the bundled third-party files above keep their own terms.
