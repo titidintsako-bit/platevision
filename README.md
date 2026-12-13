@@ -97,6 +97,15 @@ takes three things: the video, a labels file for it, and an entry in
 the same configurations as the first, and the sweep aborts if the labels file and the
 manifest disagree rather than quietly scoring every read as wrong.
 
+## What this repository carries
+
+The public tree holds one clip, `footage/gate-a.mp4`. `eval/manifest.json` still
+names `gate-b`, `gate-c` and `gate-d`, and `RESULTS.md` quotes numbers from them.
+Those clips are not in the repository: we have no right to republish them, so their
+`footage/*.labels.json` files are left out of the tree as well. A sweep over those
+ids needs the video file and will fail or skip there. Only the `gate-a` rows
+reproduce from a clean checkout.
+
 ## Measured numbers
 
 All figures below were measured on this project's machine (8-core laptop, Chromium,
