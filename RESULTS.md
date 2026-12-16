@@ -19,7 +19,7 @@ runs. Raw per-run data is in `eval/results/sweep.json`.
   registrar could have issued.
 - **exact**: valid reads equal to a labelled plate of the clip.
 - **CER**: character error rate of each valid read against the *nearest* labelled
-  plate. With 3 labels per clip this cannot tell a wrong plate from a misread,
+  plate. With 3–10 labels per clip this cannot tell a wrong plate from a misread,
   so it is a lower bound on the error, not an accuracy claim.
 - **A text yield of 1.0 is not good news.** Tesseract returns nothing for a junk
   crop; the CRNN always emits roughly ten characters, which is why it produces more
@@ -45,7 +45,7 @@ that table.
 
 ## What these numbers can and cannot say
 
-- The clips are short (31–39 s) and the pipeline runs at roughly one analysis
+- The clips are short (24–39 s) and the pipeline runs at roughly one analysis
   frame per second, so one pass yields only a few dozen recogniser calls and a
   handful of reads on the plates themselves. Differences of one or two reads
   between configurations are inside the noise; the raw per-run rows in
@@ -70,7 +70,7 @@ that table.
   highest detector score, so a static false positive in the gate cannot starve the
   vehicle's track, and the read interval and coast window let a two-second gate
   pass reach a decision.
-- Ground truth is 3 plate strings per clip, transcribed from each
+- Ground truth is 3–10 plate strings per clip, transcribed from each
   footage's own burned-in overlay. That is enough to catch a regression; it is not
   enough to quote a plate-recognition accuracy for the engine as a whole.
 - Nothing here was measured on South African footage, because none was
